@@ -86,3 +86,48 @@ Explico como iniciar con el repositorio y tambien lo clonamos,
 Tenemos la opcion de editar el readme de nuestra cuenta de github por 5 
 puntos
 ## Clase 4
+###GIT Remote
+Permite gestionar nuestras conexiones con los repositorios remotos, le 
+dice a GIT local donde enviar o de donde traer la informacion
+git remote - v Nos permite ver URL's exactas donde apunta nuestro repositorio
+git remote add<apodo> "url" Vincula nuestro repo local con uno enla nube 
+git remote set-url<apodo> "url" Cambia la URL donde apunta nuestro 
+repositorio
+###Multiples SSH
+Es como tener una llave para cada puerta, una no abre la otra ¿no?, si una 
+llave abre multiples puertas quiza deberiamos reconsiderar los cerrojos
+###Configurar Multiples SSH
+Paso 1: Generamos el SSH key con otro nombre 
+ssh-keygen -t ed25519 -C "micorreo.gmail.com" -f ~/.ssh/id_miname
+Paso 2: Creamos un archivo config para que no choquen las key
+ #Cuenta Personal(la de siempre)
+ Host github.com
+  HostName github.com
+  User git 
+  IdentyFile ~/ssh/id_ed25519
+ #Cuenta del otro Correo
+ Host github-miname
+  HostName github.com
+  User git 
+  IdentyFile ~/.ssh/id_miname
+###Configuraciones Locales 
+Las configuraciones Locales se imponen a las globales, y estas solo
+funcionan para el repositorio en el que se aplican 
+git config user.name "Mi nuevo Name"
+git config user.email "micorreo@gmail.com"
+###Git Checkout 
+Es el comando quye nos permite desplazar el HEAD(nuestro puntero o
+ lector actual)
+###El Estado "Detached HEAD"
+Normalmente el HEAD apunta a una Rama(que se mueve).En estado desacoplado el
+HEAD apunta directamente a un Commit(que es fijo)
+##Como ir y volver de un Commit 
+Para ir atras debes hacer:
+git checkout <hash_antiguo>
+Y para volver al utimo hash de la rama
+git checkout <rama>
+###Buenas Practicas del Ckeckout 
+No trabajes mucho tiempo en Detached HEAD
+Limpia tu Directorio de Trabajo 
+Usalo para aprender 
+
