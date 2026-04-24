@@ -67,3 +67,21 @@ git commit -m tipo de commit: descripcion
 5.- Añade todo el contexto que sea necesario en el cuerpo del commit
 git commit para poder escribir una contexto mas descriptibo o mas largo
 prefijo: Titulo del commit 
+##Clase 3 
+### Crear cuenta de GitHub
+LO recoemndado es hacerlo con la cuenta personal de google no la 
+institucional
+Tambien vimos que GIT no es igual a Github
+### Crear Nuevo Repositorio
+
+Ponemos el nombre del Repositorio y la descripcion si queremos, la 
+visivilidad puede ser Publica o Privada
+### Configuramos el SSH
+
+El SSH nos ayuda a conectar el git con github 
+creamos una llave con el ssh key 
+### Configuramos el repositorio y lo clonamos 
+Explico como iniciar con el repositorio y tambien lo clonamos, 
+### Readme en el perfil de github
+Tenemos la opcion de editar el readme de nuestra cuenta de github por 5 
+puntos
