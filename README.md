@@ -131,3 +131,21 @@ No trabajes mucho tiempo en Detached HEAD
 Limpia tu Directorio de Trabajo 
 Usalo para aprender 
 
+###Clase 5
+Se cambio la fehca de entrega del trabajo y se definio la hora del examen 
+del dia Sabado
+Tambien se orgajizo los grupos para el trabajo Grupelmy se registraron los
+grupos 
+Este dia no hubieron diapositivas ni subtitulos pero basicamente aprendimos
+connejemplos como funciona git flow 
+tambien hicimos algunos checkouts 
+###Clase 6 
+git checkout develop
+git fetch: mira las subramas apartir del log y no s muestra los cambios
+realizados 
+git pull origin develop
+git merge -nn para saber cuando se hicieron los merge cuando aparecen commits
+desconocidos
+Tambien vimos como se van administrando las ramas y de ese modo tener
+un manejo adecuado del trabajo en equipo 
+
