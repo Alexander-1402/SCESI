@@ -149,3 +149,23 @@ desconocidos
 Tambien vimos como se van administrando las ramas y de ese modo tener
 un manejo adecuado del trabajo en equipo 
 
+### Clase 7
+
+###Clase 8
+Corrección de la clase anterior
+Se aclaró que la configuración de reglas en GitHub no funcionó porque el nombre de la rama "Develop" estaba entre comillas. Al corregirlo, las reglas aplican a todos, incluso al admin.
+Comandos enseñados
+
+git stash -m "mensaje" — guarda cambios temporalmente sin hacer commit, útil cuando necesitas cambiar de rama sin perder trabajo.
+git stash list — lista los cambios guardados en el stash.
+git stash pop — recupera todos los cambios guardados.
+git diff archivo — muestra diferencias entre el código actual y el staged.
+git diff --staged archivo — muestra diferencias de archivos ya añadidos.
+git diff rama1 rama2 — compara diferencias entre dos ramas.
+
+Conflictos de merge
+Se demostró qué pasa cuando dos personas tocan el mismo archivo y uno hace merge primero: el otro PR queda con conflicto. La solución es hacer git merge develop en tu rama, resolver los conflictos (en VS Code o Nano), y volver a subir.
+Buenas prácticas recordadas
+
+Borrar la rama después de mergear el PR.
+Revisar siempre los PRs de los demás para anticipar conflictos.
